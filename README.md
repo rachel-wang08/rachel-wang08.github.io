@@ -1,5 +1,4 @@
 # Hi, I'm Rachel 👋
-
 G9 Student | Economics · Math · Finance
 
 ## About
