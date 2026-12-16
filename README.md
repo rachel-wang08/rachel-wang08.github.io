@@ -1,22 +1,22 @@
-# Hi, I'm Rachel 👋
-G9 Student | Economics · Math · Finance
+# Rachel Wang — G9 | Economics & Finance
+
+Welcome! I'm a Grade 9 student interested in economics, finance, and quantitative thinking.
 
 ## About
-- IELTS Reading & Writing: Full marks
-- Physics: 92 · Math: improving via AMC 10
-- Preparing: AMC 10, NEC
-- Python: quantitative backtesting & economic research
+- **School English** — Reading & Writing: 100/100
+- Building skills: Python, data analysis, financial modeling
+- Aiming for: Economics/Finance at top universities
 
-## Competitions & Awards
-- **AMC 10** — Targeting AIME qualification
-- **NEC** — Deepening macro/microeconomics
-- **IELTS** — Reading & Writing: Full marks (9.0)
+## Competitions
+- **AMC 10** — preparing
+- **NEC** — preparing
 
 ## Projects
-*Coming soon — Python stock visualization, DCF valuation model*
+- *Coming soon — Python stock visualization, DCF model*
 
 ## Blog
-*Coming soon — economics notes, investment reflections*
+- [Why Economics & Finance?](blog-1.md) — *Dec 2026*
+- *Coming soon — more notes & reflections*
 
 ## Contact
-Email: 13001984337@163.com
+- Email: 13001984337@163.com
